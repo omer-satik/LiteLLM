@@ -1,0 +1,20 @@
+model_list:
+  - model_name: "gemini-2.5-flash-lite"
+    litellm_params:
+      model: "gemini/gemini-2.5-flash-lite"
+      api_key: "<YOUR_API_KEY>"
+
+  - model_name: "openrouter-mistral-small"
+    litellm_params:
+      model: "openrouter/mistralai/mistral-small"
+      api_base: "https://openrouter.ai/api/v1"
+      api_key: "<YOUR_API_KEY>"
+
+  - model_name: "huggingface-kimi-k2"
+    litellm_params:
+      model: "huggingface/moonshotai/Kimi-K2-Thinking"
+      api_base: "https://router.huggingface.co/v1"
+      api_key: "<YOUR_API_KEY>"
+
+litellm_settings:
+  set_verbose: True
